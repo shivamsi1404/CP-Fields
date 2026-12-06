@@ -35,3 +35,6 @@ int main()
     cout << max;
     return 0;
 }
+
+// 479A - Expression: place +, * and brackets between a, b, c (order fixed) to get the maximum value.
+// Approach: brute force all six valid expressions and keep the largest.
