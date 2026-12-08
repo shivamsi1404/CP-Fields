@@ -33,3 +33,6 @@ int main(){
     }
     return 0;
 }
+
+// 734A - Anton and Danik: given a string of A/D game results, print who won more games, or Friendship on a tie.
+// Approach: count the A's and D's in one pass, then compare the two counters.
