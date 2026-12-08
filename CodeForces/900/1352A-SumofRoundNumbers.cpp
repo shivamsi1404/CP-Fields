@@ -27,3 +27,6 @@ int main()
         cout << "\n";
     }
 }
+
+// 1352A - Sum of Round Numbers: write n as a sum of the fewest round numbers (one nonzero digit followed by zeros).
+// Approach: each nonzero digit becomes one round number (digit * its place value); collect them and print the count and the list.
