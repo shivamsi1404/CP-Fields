@@ -27,7 +27,7 @@ int main()
             continue;
         }
 
-        long long cycles = (a - b + (c - d) - 1) / (c - d);
+        long long cycles = (a - b + (c - d) - 1) / (c - d); // The + G - 1 ensures that any non-zero remainder pushes the result to the next integer.
         cout << b + cycles * c << "\n";
     }
 
